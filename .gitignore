@@ -1,0 +1,8 @@
+dist*/
+target/
+staging*/
+mariadb-lab/
+release-audit/
+diagnostics/
+walkthrough-test-*/
+packaging/
